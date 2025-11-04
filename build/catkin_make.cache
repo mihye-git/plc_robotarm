@@ -1,0 +1,2 @@
+arm_conveyor_control
+-DCATKIN_DEVEL_PREFIX=/home/vboxuser/robotarm_ws/devel -DCMAKE_INSTALL_PREFIX=/home/vboxuser/robotarm_ws/install -G Unix Makefiles

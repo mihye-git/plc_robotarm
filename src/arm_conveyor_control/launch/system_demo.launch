@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="arm_conveyor_control" type="controller_task_client.py" name="controller_task_client" output="screen"/>
+  <node pkg="arm_conveyor_control" type="plc_modbus_task_server.py" name="plc_modbus_task_server" output="screen"/>
+  <node pkg="arm_conveyor_control" type="arm_task_server.py" name="arm_task_server" output="screen"/>
+</launch>

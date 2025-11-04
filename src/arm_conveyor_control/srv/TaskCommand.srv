@@ -1,0 +1,6 @@
+string target   # "conveyor" 또는 "arm"
+string command  # 예: "start","stop","pick","place","home","reverse"
+float32 value
+---
+bool success
+string message
